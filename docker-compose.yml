@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: secretpass
+      POSTGRES_DB: some_db
+    volumes:
+      - db_data:/var/lib/postgresql/data
+volumes:
+  db_data:
